@@ -1,0 +1,325 @@
+@font-face {
+    font-family: "DM Serif Display";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("../fonts/dm-sans-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/dm-sans-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Caveat";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/caveat-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Caveat";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/caveat-latin-700-normal.woff2") format("woff2");
+}
+:root {
+    --maroon: #7a0f26;
+    --red: #c8282e;
+    --pink: #fbc9d6;
+    --lav: #bfc2ff;
+    --cream: #fdf6ec;
+    --bs-body-bg: var(--cream);
+    --bs-body-color: var(--maroon);
+}
+body {
+    font-family: "DM Sans", sans-serif;
+    background: var(--cream) linear-gradient(#f3d9d9 1px, transparent 1px) 0
+        0/32px 32px;
+    color: var(--maroon);
+}
+h1,
+h2,
+h3,
+.brand {
+    font-family: "DM Serif Display", serif;
+}
+.hand {
+    font-family: "Caveat", cursive;
+}
+.topbar {
+    background: var(--pink);
+    padding: 0.9rem 0 1.4rem;
+    -webkit-mask: radial-gradient(circle 9px at 50% 100%, #0000 98%, #000) 0
+        0/24px 100%;
+}
+.topbar a {
+    color: var(--maroon);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0.8rem;
+}
+.brand {
+    font-size: 1.9rem;
+}
+.btn-nectar {
+    --bs-btn-bg: var(--red);
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: var(--red);
+    --bs-btn-hover-bg: var(--maroon);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: var(--maroon);
+    --bs-btn-active-bg: var(--maroon);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: var(--maroon);
+    border-radius: 6px;
+    font-weight: 600;
+}
+.btn-lav {
+    --bs-btn-bg: var(--lav);
+    --bs-btn-color: var(--maroon);
+    --bs-btn-border-color: var(--lav);
+    --bs-btn-hover-bg: var(--maroon);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: var(--maroon);
+}
+.band-red {
+    background: var(--red);
+    padding: 3rem 0;
+}
+.band-lav {
+    background: var(--lav);
+    padding: 3rem 0;
+}
+.paper {
+    background: var(--cream);
+    border-radius: 14px;
+    padding: 2rem;
+    position: relative;
+}
+.scallop {
+    background: #fff;
+    border-radius: 18px;
+    -webkit-mask: radial-gradient(
+            circle 9px at 12px 12px,
+            #0000 98%,
+            #000
+        ) -12px -12px;
+    border: 2px solid var(--pink);
+    padding: 1rem;
+    height: 100%;
+}
+.sticker {
+    display: inline-block;
+    background: #f7a97a;
+    color: var(--maroon);
+    border-radius: 50% 50% 50% 50%/60% 60% 40% 40%;
+    padding: 1rem 1.3rem;
+    text-align: center;
+    font-weight: 700;
+    transform: rotate(-4deg);
+}
+.sticker.pink {
+    background: var(--pink);
+}
+.sticker.dark {
+    background: var(--maroon);
+    color: #fff;
+}
+.checker {
+    height: 22px;
+    background: repeating-conic-gradient(var(--maroon) 0 25%, var(--pink) 0 50%)
+        0 0/22px 22px;
+}
+.week td {
+    border: 1px solid var(--maroon);
+    text-align: center;
+    padding: 0.8rem 0.4rem;
+    background: var(--cream);
+}
+.badge-status {
+    border: 1px solid var(--maroon);
+    border-radius: 20px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.75rem;
+}
+.countdown {
+    font-weight: 700;
+    color: var(--red);
+}
+.hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4rem);
+}
+/* Dashboard organizer */
+.step-no {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    margin-right: 0.5rem;
+}
+.form-hint {
+    font-size: 0.8rem;
+    opacity: 0.75;
+    margin-top: 0.2rem;
+}
+.chip {
+    border: 1px dashed var(--maroon);
+    background: #fff;
+    color: var(--maroon);
+    border-radius: 20px;
+    padding: 0.2rem 0.8rem;
+    font-size: 0.85rem;
+}
+.chip:hover {
+    background: var(--pink);
+}
+.tip {
+    background: var(--pink);
+    border-radius: 10px;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.9rem;
+}
+.organizer-form .form-control,
+.organizer-form .form-select {
+    background: #fff;
+    border-color: var(--pink);
+}
+/* Admin, tiket, scanner */
+.admin-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
+}
+.admin-nav a {
+    border: 1px solid var(--maroon);
+    border-radius: 20px;
+    padding: 0.25rem 0.9rem;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: var(--maroon);
+    background: #fff;
+}
+.admin-nav a.active,
+.admin-nav a:hover {
+    background: var(--maroon);
+    color: #fff;
+}
+.stat {
+    background: #fff;
+    border: 2px solid var(--pink);
+    border-radius: 14px;
+    padding: 0.9rem 1rem;
+    height: 100%;
+}
+.stat .n {
+    font-family: "DM Serif Display", serif;
+    font-size: 1.7rem;
+    line-height: 1.1;
+}
+.stat .l {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+.tbl {
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+.tbl th {
+    background: var(--pink);
+    text-align: left;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+.tbl td {
+    padding: 0.55rem 0.7rem;
+    border-top: 1px solid #f3d9d9;
+    vertical-align: middle;
+}
+.ticket-card {
+    background: #fff;
+    border: 2px dashed var(--maroon);
+    border-radius: 16px;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.ticket-card img {
+    width: 130px;
+    height: 130px;
+    background: #fff;
+    border: 1px solid var(--pink);
+    border-radius: 8px;
+}
+.scan-video {
+    width: 100%;
+    max-height: 340px;
+    background: #222;
+    border-radius: 14px;
+    object-fit: cover;
+}
+.scan-result {
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    border: 3px solid transparent;
+    transition: background 0.15s;
+}
+.scan-result.idle {
+    background: #fff;
+    border-color: var(--pink);
+    font-weight: 400;
+}
+.scan-result.ok {
+    background: #d6f5df;
+    border-color: #1c8c47;
+    color: #0e5a2b;
+}
+.scan-result.used {
+    background: #fff4c2;
+    border-color: #c99700;
+    color: #6e5200;
+}
+.scan-result.invalid {
+    background: #fbd5d8;
+    border-color: #c8282e;
+    color: #7a0f26;
+}
+.scan-result .big {
+    font-size: 1.5rem;
+    font-family: "DM Serif Display", serif;
+}
