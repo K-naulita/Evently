@@ -1,6 +1,6 @@
 # EVENTLY
 
-**Platform manajemen event dan penjualan tiket terintegrasi** — Final Project mata kuliah *Pemrograman Berbasis Kerangka Kerja D*, Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember.
+**Platform manajemen event dan penjualan tiket terintegrasi** - Final Project mata kuliah *Pemrograman Berbasis Kerangka Kerja D*, Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember.
 
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)
@@ -25,11 +25,11 @@ EVENTLY mempertemukan penyelenggara acara, pembeli tiket, panitia lapangan, dan 
 
 Keunggulan teknis:
 
-- **Reservasi kuota atomik** — satu pernyataan `UPDATE` memeriksa stok, periode jual, dan batas beli sekaligus, sehingga tiket tidak terjual melebihi kuota meski banyak pembeli memesan bersamaan.
-- **Batas waktu bayar 15 menit** — pesanan yang tidak dibayar kedaluwarsa otomatis oleh scheduler (`bookings:expire`) dan kuota dikembalikan.
-- **E-ticket idempoten** — satu tiket per peserta; pembayaran yang diproses ulang tidak menerbitkan tiket ganda.
-- **Check-in anti ganda** — kunci unik `(e_ticket_id, event_session_id)` menjamin satu tiket hanya dapat check-in sekali per sesi. Hasil pindai berwarna: hijau (valid), kuning (sudah dipakai), merah (tidak valid).
-- **RBAC** — empat peran dengan middleware `role`, nomor rekening organizer dienkripsi, dokumen legal disimpan pada penyimpanan privat.
+- **Reservasi kuota atomik** - satu pernyataan `UPDATE` memeriksa stok, periode jual, dan batas beli sekaligus, sehingga tiket tidak terjual melebihi kuota meski banyak pembeli memesan bersamaan.
+- **Batas waktu bayar 15 menit** - pesanan yang tidak dibayar kedaluwarsa otomatis oleh scheduler (`bookings:expire`) dan kuota dikembalikan.
+- **E-ticket idempoten** - satu tiket per peserta; pembayaran yang diproses ulang tidak menerbitkan tiket ganda.
+- **Check-in anti ganda** - kunci unik `(e_ticket_id, event_session_id)` menjamin satu tiket hanya dapat check-in sekali per sesi. Hasil pindai berwarna: hijau (valid), kuning (sudah dipakai), merah (tidak valid).
+- **RBAC** - empat peran dengan middleware `role`, nomor rekening organizer dienkripsi, dokumen legal disimpan pada penyimpanan privat.
 
 ## Teknologi
 
@@ -65,13 +65,13 @@ php artisan key:generate
 
 Buat database kosong bernama `evently`, lalu pilih **salah satu** cara mengisi database.
 
-**Cara A — migrasi dan seeder (disarankan)**
+**Cara A - migrasi dan seeder (disarankan)**
 
 ```bash
 php artisan migrate --seed
 ```
 
-**Cara B — impor berkas SQL**
+**Cara B - impor berkas SQL**
 
 Impor `database/database.sql` (sudah berisi struktur dan data contoh) melalui HeidiSQL, phpMyAdmin, atau:
 
