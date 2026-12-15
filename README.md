@@ -2,6 +2,8 @@
 
 **Platform manajemen event dan penjualan tiket terintegrasi** - Final Project mata kuliah *Pemrograman Berbasis Kerangka Kerja D*, Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember.
 
+Link web Evently https://evently-fp.up.railway.app/
+
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
